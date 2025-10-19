@@ -211,11 +211,10 @@ export default {
     },
     {
       tema: 'Tipologías de calzado',
-      referencia:
-        'Motawi, W. (2018). Cómo se hacen los zapatos: Una mirada al interior de una verdadera fábrica de calzado deportivo.',
-      tipo: 'Capítulo 1',
+      referencia: 'Cómo hacer un zapato Oxford. (2025). Valevro.',
+      tipo: 'Articulo',
       link:
-        'https://www.google.com.pe/books/edition/C%C3%B3mo_se_hacen_los_zapatos/yYwpEAAAQBAJ?hl=es-419&gbpv=0',
+        'https://valevro.com/es/blogs/crafting-shoes/how-to-make-an-oxford-shoe',
     },
     {
       tema: 'Fases del proceso productivo de calzado',
